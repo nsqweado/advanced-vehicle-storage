@@ -1,39 +1,28 @@
-🚗 Advanced QBCore Garage System (Modern NUI + SQL)
+# nsq_garage
 
-Upgrade your server with a fully modern, optimized, and user-friendly garage system!
+QBCore için NUI panelli garage scripti.
 
-✨ Features:
-• Modern NUI design (premium GTA-style UI)
-• Retrieves all vehicles directly from SQL (player_vehicles)
-• Remote garage system (spawn vehicles from any garage)
-• Detailed vehicle panel (fuel, engine, body)
-• Vehicle preview system (FiveM vehicle images)
-• Custom vehicle naming system (rename feature)
-• Multi-garage support (Motel, Airport, Sandy, Paleto)
-• Interaction with E key (no ox_target required)
-• Player spawns directly into driver seat
-• Automatic key system (qb-vehiclekeys compatible)
-• Search system (by plate & vehicle name)
-• Locales system (TR / EN included)
+## Özellikler
+- Pedli garage görünümü
+- Garage açma noktası `E` tuşu ile çalışır
+- Araç koyma noktası `E` tuşu ile çalışır
+- Araç çıkarınca oyuncu sürücü koltuğunda spawn olur
+- Başka garage kaydındaki araçları da mevcut garage'dan çekebilirsin
+- Araçlar SQL'den `player_vehicles` tablosundan gelir
+- Araç görselleri FiveM docs üzerinden çekilir
 
-🧠 Technical:
-• Fully QBCore compatible
-• oxmysql supported
-• Highly optimized (0.00ms idle)
-• Fully configurable
+## Gereksinimler
+- qb-core
+- oxmysql
+- ox_lib
 
-🎨 UI:
-• Vehicle list on the left
-• Detailed panel on the right
-• Large vehicle preview
-• Clean and smooth animations
+## Kurulum
+1. Script klasörünü `aligaraj` veya istediğin isimle resources içine at.
+2. `ensure scriptadi` ekle.
+3. Config içinden garage koordinatlarını düzenle.
+4. Database tablo kolonların farklıysa configden kolon adlarını değiştir.
 
-📦 Requirements:
-• qb-core
-• oxmysql
-• qb-vehiclekeys (recommended)
-
-💬 Support:
-For installation and support, contact via Discord.
-
-🚀 Bring a premium garage experience to your server!
+## Noktalar
+- `openPoint` = garage panelini açma noktası
+- `vehicleSpawn` = aracın spawn olacağı yer
+- `storePoint` = aracı geri koyma noktası
